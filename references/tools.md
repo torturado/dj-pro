@@ -22,6 +22,83 @@ uv pip install --python "$P" demucs
 
 The separator uses a local `955717e8-8726e21a.th` in `~/.local/share/dj-pro/models` if present. Otherwise Demucs loads its standard htdemucs model and needs network access the first time it fetches weights. Audio processing runs locally.
 
+### Optional Beat This! setup
+
+For a second beat grid and estimated downbeats, use the same CPU PyTorch and torchaudio pair as above. Install the tracker independently of Demucs. From a fresh working directory, fetch the [authors' small0 checkpoint](https://github.com/CPJKU/beat_this) once. Verify its digest before installing it.
+
+```bash
+uv pip install --python "$P" 'beat-this==1.1.0'
+curl -fL 'https://cloud.cp.jku.at/public.php/dav/files/7ik4RrBKTS273gp/small0.ckpt' -o small0.ckpt
+"$P" - <<'PY'
+import hashlib
+from pathlib import Path
+
+data = Path("small0.ckpt").read_bytes()
+if hashlib.sha256(data).hexdigest() != "6074be2c4d490c5f6101fcc374a1ec72ae93456e23bb6019783b849f5dc7d47b":
+    raise SystemExit("Unexpected small0 checkpoint")
+target = Path.home() / ".local/share/dj-pro/models/beat_this-small0.ckpt"
+target.parent.mkdir(parents=True, exist_ok=True)
+with target.open("xb") as output:
+    output.write(data)
+PY
+```
+
+Run `"$P" -B "$S/detect_phrases.py" B.wav --beat-this` to add a parallel analysis of one track. Inference uses the local checkpoint. See [model selection and interpretation](music-models.md).
+
+### Optional phrase hierarchy
+
+Install Beat This! first. Use a fresh destination for the [music-x-lab model](https://github.com/music-x-lab/Self-Supervised-Metrical-Structure) and its [audio checkpoint](https://drive.google.com/drive/folders/1uCPgijXKiYPHO9bxfr49hpuQtqJQerpy). The upstream Python modules import MIDI and HDF5 utilities even for audio inference.
+
+```bash
+M="$HOME/.local/share/dj-pro/models/meter"
+uv pip install --python "$P" pretty-midi h5py pydub
+git clone https://github.com/music-x-lab/Self-Supervised-Metrical-Structure.git "$M"
+git -C "$M" checkout --detach bdabe679a9a5a5900dba56666b535af734e646b7
+W="$M/cache_data/tcn_audio_metrical_v1.0_crf.cp.sdict"
+curl -fL 'https://drive.usercontent.google.com/download?id=15icgxMypPTRyuc0xbYDCjmGVzkNBn8gh&export=download&confirm=t' -o "$W"
+printf '%s  %s\n' abcb96c9c1aaf5191c660b98140262e6a9a43430c8209d4c19ab97b044bf8964 "$W" | sha256sum -c -
+```
+
+After the digest passes, run `"$P" -B "$S/detect_phrases.py" B.wav --hierarchy`. Use the estimated bar counts on 4/4 material.
+
+### Optional SongFormer
+
+Use an isolated Python 3.12 environment for the [ASLP-lab model](https://huggingface.co/ASLP-lab/SongFormer). The complete checkpoint includes both audio encoders and takes 2.76 GB on disk. MusicFM also reads a small Conformer configuration from the Hugging Face cache. Run the setup and inference as the same user. The worker runs the pinned snapshot's Python code locally with network access to the Hub disabled.
+
+```bash
+D="$HOME/.local/share/dj-pro"
+Q="$D/songformer-venv/bin/python"
+uv venv --python 3.12 "$D/songformer-venv"
+uv pip install --python "$Q" --index https://download.pytorch.org/whl/cpu 'torch==2.8.0+cpu' 'torchaudio==2.8.0+cpu'
+uv pip install --python "$Q" --index https://download.pytorch.org/whl/cpu \
+  'torchvision==0.23.0+cpu' 'transformers==4.51.1' 'muq==0.1.0' 'omegaconf==2.3.0' \
+  'x-transformers==2.4.14' 'ema-pytorch==0.7.7' 'loguru==0.7.3' 'librosa==0.11.0' \
+  'numpy==1.26.4' 'scipy==1.15.2' 'msaf==0.1.80'
+"$Q" - <<'PY'
+import hashlib
+from pathlib import Path
+from huggingface_hub import hf_hub_download, snapshot_download
+
+def verify(path, expected):
+    with open(path, "rb") as source:
+        if hashlib.file_digest(source, "sha256").hexdigest() != expected:
+            raise SystemExit(f"Unexpected digest for {path}")
+
+config = hf_hub_download("facebook/wav2vec2-conformer-rope-large-960h-ft", "config.json")
+verify(config, "7a63cb5706c9a37483f1973a3c226d54eb504ce15cf62cb52637019540c8a75d")
+root = Path.home() / ".local/share/dj-pro/models/songformer"
+snapshot_download(
+    "ASLP-lab/SongFormer",
+    revision="a75880ed1b7375ac71860ec6c4fc9c899cf99515",
+    allow_patterns=["*.py", "*.json", "model.safetensors", "*/LICENSE", "*README.md"],
+    local_dir=root,
+)
+verify(root / "model.safetensors", "8dcabf4ea19973edd51b9e5794004775fa7e8de3ecfa07eb1dbce00f516ce7f7")
+PY
+```
+
+Run `"$P" -B "$S/detect_phrases.py" B.wav --songformer` for sections alone. With both models installed, use `"$P" -B "$S/detect_phrases.py" B.wav --hierarchy --songformer` to [compare phrase and section times](music-models.md#compare-phrases-with-sections). Run one record at a time on CPU.
+
 ## Inspect the material
 
 ```bash

@@ -21,7 +21,7 @@ DJs, selectors, dancers, engineers, and collectors can contribute without writin
 | Which record should come next? | [Musical direction and reading the floor](references/musical-direction.md) · [Selection](references/track-selection.md) · [Energy](references/energy-management.md) |
 | What does this room expect? | [Spanish remember](references/genres/remember.md) · [House](references/genres/house.md) · [Techno](references/genres/techno.md) · [Trance](references/genres/trance.md) · [Open format](references/genres/open-format.md) |
 | Where can I study real sets and techniques? | [Set studies and scene archives](references/set-studies.md) · [Books and practice sources](references/dj-library.md) · [Mix research](references/mix-research.md) |
-| Where should the next record enter? | [Timing](references/beatmatching.md) · [Phrasing](references/phrasing.md) · [Harmony](references/harmonic-mixing.md) |
+| Where should the next record enter? | [Timing](references/beatmatching.md) · [Phrasing](references/phrasing.md) · [Harmony](references/harmonic-mixing.md) · [Specialist models and benchmarks](references/music-models.md) |
 | Which move serves the music? | [Listening notes](references/listening-notes.md) · [31 transitions](references/transition-techniques.md) · [Mashup case studies and arrangements](references/creative-mashups.md) |
 | Will the mix translate to a club system? | [Engineering](references/audio-engineering.md) · [Review rubric](references/quality-control.md) |
 
