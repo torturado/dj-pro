@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ruff_cache/
+.DS_Store
+*.wav
+*.aif
+*.aiff
+*.mp3
+*.flac
+*.m4a
+*.ogg
+*.opus
+*.pcm
+*.th
+*.pt
+*.safetensors

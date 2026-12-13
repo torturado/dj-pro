@@ -1,0 +1,4 @@
+interface:
+  display_name: "DJ Pro"
+  short_description: "Plan, mix, and review DJ sets with musical context"
+  default_prompt: "Use $dj-pro to build a DJ set from my tracks, explain the key transitions, and verify the exported mix."

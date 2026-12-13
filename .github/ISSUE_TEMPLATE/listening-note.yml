@@ -1,0 +1,50 @@
+name: Share a DJ reference
+description: Teach a musical decision, add a scene detail, or challenge an existing note.
+title: "[Reference] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Write in any language. One specific moment is enough. Link the recording if it is public and share your own words.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What are you sharing?
+      options:
+        - A moment in a recorded set
+        - A technique or listening exercise
+        - A scene or historical detail
+        - A correction or counterexample
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Where should we listen?
+      description: Include the scene, era, room, versions, and a public link with timestamp if available. For an exercise, give a cue or bar count.
+    validations:
+      required: true
+  - type: textarea
+    id: choice
+    attributes:
+      label: What changes, and why does it matter?
+      description: Describe the audible detail, the decision it suggests, and the effect on the music. Flag any inference about how a DJ did it.
+    validations:
+      required: true
+  - type: textarea
+    id: alternative
+    attributes:
+      label: When would you do something different?
+      description: A different room, another edit, or a counterexample can change the decision.
+  - type: input
+    id: credit
+    attributes:
+      label: How should we credit you?
+      description: Give a name or handle and an optional link. Your GitHub handle is the default.
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Permission to include your note
+      options:
+        - label: I can share this original contribution under CC BY 4.0, including English translations with credit.
+          required: true
