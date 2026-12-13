@@ -11,6 +11,24 @@ Identify the era, city, club, labels, and records the audience remembers. Use th
 | Eurodance and commercial dance of the 1990s and 2000s | Give familiar choruses room, vary vocal entrances, and use club versions for extended blends. Let an instrumental answer a run of sung hooks. |
 | Classic trance, progressive house, and hard trance | Pick a melodic destination for each stretch. Build in layers and resolve the previous tension before the next anthem. |
 
+## Four decisions from Spanish dance music
+
+**Spook, change edition inside the song.** Fran Lenaers remembers playing B-Movie's *Nowhere Girl* at one of Spook's closing moments, pairing it with The The's *Uncertain Smile* around the marimbas and moving from the maxi to the LP version. Locate the passage beginning “Al escucharla” in [Valencia Plaza's history of Spook](https://valenciaplaza.com/musica-opera-valencia-comunitat-valenciana/spook-cumple-40-anos-y-volvera-a-sonar-nowhere-girl).
+
+Try a handoff between two versions of one record. Mark the last shared figure and the first detail unique to the second version. Match the figure, cut on its resolution and let the new detail arrive alone. If the performances drift, make the exchange on a single attack. For a period reconstruction, check the release date of each version separately. A resident's memory establishes a lead for research. A current remix can serve a retrospective set.
+
+**Catalan mákina, build a pairing around contrast.** In his account of discovering mixing, Pastis recalls combining disparate material from the 1980s and hearing two or three records become a single piece. See the paragraph beginning “Jo sempre he punxat” in [La República's Catalan interview](https://www.larepublica.cat/altres-categories/cultura/entrevista-dj-pastis-el-meu-deure-es-fer-felic-a-les-persones-i-fer-les-ballar/).
+
+Try the [base and melody exercise](../set-studies.md#distinguish-the-scenes-before-choosing-the-base) with two candidates. Give the first base a complementary offbeat and the second a strong hook of its own. If the second creates an answer in the melody's rests, keep it through the answer. If both parts insist on the same accent, clear the base for the pickup.
+
+**Pont Aeri, choose which recognition to spend.** The Escuderos' account of *Flying Free* distinguishes the Marian Dacal vocal A-side from an instrumental by Xavi Metralla on the flip. The song's later audience extended to weddings and local celebrations. Verify the actual B-side title and arrangement before cueing it as a backing. [GQ, oral history of the release](https://www.revistagq.com/noticias/articulo/historia-flying-free-pont-aeri)
+
+For a shared final chorus, count back from the first sung pickup and protect its breath. For a room that knows the bases, audition the instrumental on its own merits. If an early tease gives away the whole refrain, save the vocal for the moment when people have time to answer it.
+
+**Eurodance, identify the part people inherited.** Football supporters adapted *Freed from Desire* into a chant. The song and a later chant can cue different words at the same moment. [The Guardian on Gala and the Wigan adaptation](https://www.theguardian.com/music/article/2024/may/31/freed-from-desire-gala-wigan-athletic-will-griggs-on-fire)
+
+For a communal response, leave one gap after the room has already answered a complete line. For a crowd following the original verse, leave Gala in front. Keep the lyric in a headphone mix unless the instrumental answers the gap on its own.
+
 ## Adapt to the occasion
 
 - **Festival.** Establish identity early, spread out collective moments, and prepare a singable finish.

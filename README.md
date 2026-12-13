@@ -18,11 +18,11 @@ DJs, selectors, dancers, engineers, and collectors can contribute without writin
 
 | Question | References |
 |---|---|
-| Which record should come next? | [Musical direction](references/musical-direction.md) · [Selection](references/track-selection.md) · [Energy](references/energy-management.md) |
+| Which record should come next? | [Musical direction and reading the floor](references/musical-direction.md) · [Selection](references/track-selection.md) · [Energy](references/energy-management.md) |
 | What does this room expect? | [Spanish remember](references/genres/remember.md) · [House](references/genres/house.md) · [Techno](references/genres/techno.md) · [Trance](references/genres/trance.md) · [Open format](references/genres/open-format.md) |
 | Where can I study real sets and techniques? | [Set studies and scene archives](references/set-studies.md) · [Books and practice sources](references/dj-library.md) · [Mix research](references/mix-research.md) |
 | Where should the next record enter? | [Timing](references/beatmatching.md) · [Phrasing](references/phrasing.md) · [Harmony](references/harmonic-mixing.md) |
-| Which move serves the music? | [Listening notes](references/listening-notes.md) · [15 transitions](references/transition-techniques.md) · [Mashups](references/creative-mashups.md) |
+| Which move serves the music? | [Listening notes](references/listening-notes.md) · [31 transitions](references/transition-techniques.md) · [Mashup case studies and arrangements](references/creative-mashups.md) |
 | Will the mix translate to a club system? | [Engineering](references/audio-engineering.md) · [Review rubric](references/quality-control.md) |
 
 ## Install
@@ -40,6 +40,8 @@ Planning and reading the guides work immediately. For audio production, follow t
 > Use $dj-pro to plan a Spanish remember set for a late slot. Here is my crate. Give me two possible routes into the last anthem and explain which you would take.
 
 > Use $dj-pro to mix these two WAVs. Protect the vocal pickup. Compare a percussion bridge with a long blend and render the stronger version.
+
+> Use $dj-pro to turn these three hooks into a live edit on two decks. Mark the reload window and give me a way out if the crowd starts singing through the planned cut.
 
 > Use $dj-pro to audit this mix for mono playback. Give me timestamps and distinguish what you measured from what you heard.
 
