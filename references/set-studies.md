@@ -52,7 +52,7 @@ Two NTS Supporter Radio tracklists place Chimo Bayo's *Así me gusta a mí (Acap
 
 **Try it.** Record a one-sentence introduction that sets up a question about this particular night. Cue a familiar sung answer from its first breath. Let the answer finish before introducing drums. Play the pair once to someone who knows the event and ask what connected the two.
 
-**Decision.** I'd risk interrupting the dance for the joke if the room can join in by the second line. At a changeover with dancers still locked to the previous DJ's bass, keep the pulse and fit the answer into a drum break.
+**Decision.** Risk interrupting the dance for the joke if the room can join in by the second line. At a changeover with dancers still locked to the previous DJ's bass, keep the pulse and fit the answer into a drum break.
 
 ### Randall introduces an unfamiliar sound
 
@@ -60,7 +60,7 @@ Two NTS Supporter Radio tracklists place Chimo Bayo's *Así me gusta a mí (Acap
 
 **Try it.** Find a break whose internal rhythm changes while the bar stays the same length. Mark its first altered hit. Give the room two bars of plain time, then clear the outgoing break just before that hit. Compare with a double drop in which both breaks return together.
 
-**Decision.** For a first play I'd give up the extra impact if a listener can tap the pulse and still pick out what bent against it. If the incoming break is already a crowd cue and leaves long holes, a second break answering in those holes can make the familiar drop worth hearing again.
+**Decision.** For a first play, give up the extra impact if a listener can tap the pulse and still pick out what bent against it. If the incoming break is already a crowd cue and leaves long holes, a second break answering in those holes can make the familiar drop worth hearing again.
 
 ### DJ K puts a tiny sound in the foreground
 
@@ -68,7 +68,7 @@ Two NTS Supporter Radio tracklists place Chimo Bayo's *Así me gusta a mí (Acap
 
 **Try it.** Choose a short, distinctive sound already in the crate. Find a two-bar kick pattern with a gap in the upper percussion. Place the sound once in the gap, then repeat the pattern without it. Compare with a version in which the sound returns on every bar.
 
-**Decision.** I'd keep a single appearance if it makes the next empty gap feel expectant. Repetition can turn the same surprise into a tiring high accent. If dancers are using that accent to place a step against a displaced kick, keep it regular until another part takes over the count.
+**Decision.** Keep a single appearance if it makes the next empty gap feel expectant. Repetition can turn the same surprise into a tiring high accent. If dancers are using that accent to place a step against a displaced kick, keep it regular until another part takes over the count.
 
 ## What holds a change of direction together?
 
@@ -78,7 +78,7 @@ Two NTS Supporter Radio tracklists place Chimo Bayo's *Así me gusta a mí (Acap
 
 **Try it.** Mark two one-bar riffs with different attack patterns. Play A intact twice. In the third bar, replace only its last two beats with B, then return to A on beat one. Compare with a full bar of B. Tap straight through the return with the screen hidden.
 
-**Decision.** I'd use the shorter interruption when B is identifiable in two beats. The return becomes part of the rhythm, at the price of leaving B's phrase unfinished. If B's identity comes from a pickup resolving across the bar line, give it the pickup and the following bar before returning.
+**Decision.** Use the shorter interruption when B is identifiable in two beats. The return becomes part of the rhythm, at the price of leaving B's phrase unfinished. If B's identity comes from a pickup resolving across the bar line, give it the pickup and the following bar before returning.
 
 ### Jyoty places an instrumental between two voices
 
@@ -86,7 +86,7 @@ Two NTS Supporter Radio tracklists place Chimo Bayo's *Así me gusta a mí (Acap
 
 **Try it.** Mark the earliest word that gives away a familiar edit, the first complete drum figure in an instrumental and a new MC's pickup. Give the hook one complete line. Cut to the instrumental for two repetitions of its figure, then bring in the MC. Compare with going directly from voice to voice.
 
-**Decision.** I'd trade the second singalong line for time to learn the new rhythm if the next pickup sounds easy to place. If the MC answers the first singer's words, even two bars can kill the reply. Make the direct cut and save the instrumental for after the exchange.
+**Decision.** Trade the second singalong line for time to learn the new rhythm if the next pickup sounds easy to place. If the MC answers the first singer's words, even two bars can kill the reply. Make the direct cut and save the instrumental for after the exchange.
 
 ### DJ Lag takes two routes from Destiny to Lucifer
 
@@ -94,7 +94,7 @@ Two NTS Supporter Radio tracklists place Chimo Bayo's *Así me gusta a mí (Acap
 
 **Try it.** Fix the opening record and the first big vocal arrival. Build two routes between them. On one, follow the opener's last exposed drum pattern with a related rhythm and hold all voices until the arrival. On the other, introduce a short chant at that cue and move through two contrasting drum patterns before the same arrival.
 
-**Decision.** I'd save the first voice for the arrival if its entrance feels bigger after percussion alone. That asks dancers to follow the drums for longer. If they need a common accent through a change of swing, bring the chant forward and let the big vocal answer it.
+**Decision.** Save the first voice for the arrival if its entrance feels bigger after percussion alone. That asks dancers to follow the drums for longer. If they need a common accent through a change of swing, bring the chant forward and let the big vocal answer it.
 
 ## What makes the last record feel final?
 
@@ -104,7 +104,7 @@ Two NTS Supporter Radio tracklists place Chimo Bayo's *Así me gusta a mí (Acap
 
 **Try it.** For a listening-room close, take a familiar lead with a long release. Compare it at native speed and slowed enough for its last note to span the gap before the final song's pickup. Match playback levels. Check the exposed decay for pitch clashes or a grainy stretch, then play the last song through its first line.
 
-**Decision.** I'd sacrifice some forward motion if the tune remains recognizable and the longer decay makes room for a different final voice. If the listener identifies the tune by the speed of its repeated notes, keep the original pulse and use its last chord alone as the bridge.
+**Decision.** Sacrifice some forward motion if the tune remains recognizable and the longer decay makes room for a different final voice. If the listener identifies the tune by the speed of its repeated notes, keep the original pulse and use its last chord alone as the bridge.
 
 ### Jeff Mills reverses an earlier pair
 
@@ -112,7 +112,7 @@ Two NTS Supporter Radio tracklists place Chimo Bayo's *Así me gusta a mí (Acap
 
 **Try it.** Early on, play A's distinctive figure into B's first full bass phrase. Near the end, reintroduce B at that same bass phrase. On its last turn, bring back A's figure and let A reach a cadence the first pass skipped. Compare the close with B alone.
 
-**Decision.** I'd spend two closing slots on the return if hearing B makes A feel like a remembered destination. If A ends in a long build that promises another drop, reverse the plan during preparation. Choose the record with the convincing final cadence as the first one the room hears.
+**Decision.** Spend two closing slots on the return if hearing B makes A feel like a remembered destination. If A ends in a long build that promises another drop, reverse the plan during preparation. Choose the record with the convincing final cadence as the first one the room hears.
 
 ### CC:DISCO! saves a discovery for last
 
@@ -120,7 +120,7 @@ Two NTS Supporter Radio tracklists place Chimo Bayo's *Así me gusta a mí (Acap
 
 **Try it.** Put the shared anthem one slot early. Mark the final resolved line of its chorus and the first complete statement of a personal favorite the audience may never have heard. Start the discovery after that line. Budget enough time for its own refrain to come back once and for the ending to decay.
 
-**Decision.** I'd close this way when the second refrain can turn a discovery into something people leave singing. It gives up the certainty of an instant collective response. With only one chorus left before curfew, end on the shared song and move the discovery earlier.
+**Decision.** Close this way when the second refrain can turn a discovery into something people leave singing. It gives up the certainty of an instant collective response. With only one chorus left before curfew, end on the shared song and move the discovery earlier.
 
 ## Build an arc from the studies
 

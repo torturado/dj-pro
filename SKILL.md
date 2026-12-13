@@ -11,7 +11,7 @@ Decide what the listener gains from hearing these records together. Give each pa
 
 - Identify the requested outcome. For a mix, deliver playable audio. For a cue sheet, provide actionable timings. For an opinion, leave the recording intact. For a revision, keep the previous version and verify the replacement.
 - Establish duration, room, audience, time slot, style, must-plays, exclusions, source restrictions, playback system, and output format. Infer reasonable defaults. Ask only for missing information that would materially change the result.
-- For two records, design the handoff and its aftermath. For a full set, work in chapters and assess the complete arc. For an existing recording, start with the delivered file and [quality control](references/quality-control.md).
+- For two records, design the handoff and its aftermath. For a full set, work in chapters and assess the complete arc. For an existing recording, start with the delivered file, [quality control](references/quality-control.md) and [timestamped handoff annotation](references/set-studies.md#annotate-a-handoff-without-guessing-the-controls).
 - Resolve paths relative to this skill. Follow the [audio tools and cue plan](references/tools.md) for setup and commands. Work in a fresh session directory outside the skill. Keep sources, stems, intermediates, and deliverables separate.
 
 ## Make musical decisions
@@ -22,7 +22,7 @@ Decide what the listener gains from hearing these records together. Give each pa
 4. **Use a reference to make a choice.** Consult the [listening notes](references/listening-notes.md) for a similar musical problem. For a specific DJ, era or programming approach, use the [set studies and scene archives](references/set-studies.md). For new techniques and further sources, use the [book selection and research method](references/dj-library.md). Identify the cue, intended effect and a condition that would change the decision. Try the alternatives on the current records.
 5. **Map the records.** Mark the first downbeat, drift, phrase boundaries, vocal pickups, bass pattern, hook, and local key changes. Check estimates against the recording. See [beatmatching](references/beatmatching.md), [phrasing](references/phrasing.md), and [harmonic mixing](references/harmonic-mixing.md).
 6. **Design each handoff.** Decide who owns the vocal, low end, and lead at each stage. Pick the moment the crowd recognizes the incoming record. Choose a [transition technique](references/transition-techniques.md) and justify its duration musically. Compare recent handoffs for repetition in both timing and outcome.
-7. **Develop a signature moment.** Use the [mashup cases and arrangements](references/creative-mashups.md) to build a conversation, tease, or reprise when the material supports it. Check the actual deck count, reload time and recovery cue. Compare the idea with a stripped-back version at equal loudness.
+7. **Develop a signature moment.** Use the [mashups, edits and arrangements](references/creative-mashups.md) to build a conversation, tease, or reprise when the material supports it. Check the actual deck count, reload time and recovery cue. Compare the idea with a stripped-back version at equal loudness.
 
 ## Produce and verify
 
