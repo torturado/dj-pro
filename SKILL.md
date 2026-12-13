@@ -26,6 +26,8 @@ Decide what the listener gains from hearing these records together. Give each pa
 
 ## Produce and verify
 
+- For a visual replay, interactive booth or DJM-V10 performance, use the [booth workflow](references/booth.md) from the first edit. Write the channel moves into the cue plan as you mix. Export the audio and player together with `export_booth.py`. Check the recorded controls, meter levels and sound before, during and after a handoff, including a backward seek. Label a reconstruction from a finished mix as an interpretation.
+
 - When an estimate or a published statistic drives an edit, check the [mix research and diagnostic examples](references/mix-research.md) for assumptions, counterexamples and ways to verify it.
 - Render the most exposed transitions first, including a phrase on both sides. Check each deck and the sum. Fix overlapping lyrics, drift, bass holes, and artifacts at their source. Assemble the full set and apply [audio engineering](references/audio-engineering.md).
 - Decode the entire export. Inspect difficult moments against the sources and premaster. Use the [review rubric](references/quality-control.md). Correct confirmed defects within scope and verify the new file. When asked for independent reviews, give each reviewer the same version and brief without suggesting diagnoses.

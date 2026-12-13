@@ -112,6 +112,8 @@ Add `--deep` to the inventory command for full-track analysis. The last line rep
 
 ## Write the cue plan
 
+For a session with a playable console, use the [DJM-V10 cue plan and export command](booth.md). That renderer models four EQ bands, independent channel and crossfaders, cue buses and effects. The following example uses the three-band audio renderer.
+
 Save the following example as `plan.json` in the session directory. Times are decimal seconds. This eight-bar overlap at 120 BPM takes 32 seconds from A at 120 BPM and 30 seconds from B at 128 BPM. Both files start on the downbeat. B enters at 16 seconds and takes the bass at 24 seconds. Adapt the cues to the recordings.
 
 ```json

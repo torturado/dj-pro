@@ -134,13 +134,15 @@ def check_plan(report, chapters, plan, levels, bass):
             ):
                 report["errors"].append(f"chapter_{i + 1}")
     transitions = plan.get("transitions", [])
-    report["bars"] = dict(Counter(str(row["bars"]) for row in transitions))
+    report["bars"] = dict(
+        Counter(str(row["bars"]) for row in transitions if "bars" in row)
+    )
     report["techniques"] = dict(Counter(row["technique"] for row in transitions))
     report["crossings"] = []
     for cue in transitions:
-        at = round(cue["at"])
-        if at < 0 or at >= len(levels):
+        if not 0 <= cue["at"] < plan["duration"]:
             raise ValueError("Transition outside audio")
+        at = min(round(cue["at"]), len(levels) - 1)
         around = levels[max(0, at - 2) : at + 3]
         row = {"at_s": cue["at"], "min_rms_db": min(around)}
         if 4 <= at <= len(levels) - 4:
@@ -149,9 +151,8 @@ def check_plan(report, chapters, plan, levels, bass):
             )
         report["crossings"].append(row)
     for field in ("bars", "techniques"):
-        if len(transitions) >= 4 and max(report[field].values()) >= 0.7 * len(
-            transitions
-        ):
+        observations = sum(report[field].values())
+        if observations >= 4 and max(report[field].values()) >= 0.7 * observations:
             report["warnings"][f"repeated_{field}"] = True
 
 

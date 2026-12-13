@@ -1,0 +1,119 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": [
+    "react",
+    "jsx-a11y"
+  ],
+  "settings": {
+    "jsx-a11y": {
+      "components": {
+        "Label": "label"
+      }
+    }
+  },
+  "rules": {
+    "react/forbid-elements": [
+      "error",
+      {
+        "forbid": [
+          {
+            "element": "button",
+            "message": "Use <Button> from components/ui."
+          },
+          {
+            "element": "input",
+            "message": "Use <Input>, <Checkbox>, <RadioGroup>, <Switch> or <Slider> from components/ui."
+          },
+          {
+            "element": "select",
+            "message": "Use <Select> or <NativeSelect> from components/ui."
+          },
+          {
+            "element": "textarea",
+            "message": "Use <Textarea> from components/ui."
+          },
+          {
+            "element": "dialog",
+            "message": "Use <Dialog>, <AlertDialog> or <Sheet> from components/ui."
+          },
+          {
+            "element": "progress",
+            "message": "Use <Progress> from components/ui."
+          },
+          {
+            "element": "table",
+            "message": "Use <Table> from components/ui."
+          }
+        ]
+      }
+    ],
+    "no-restricted-imports": [
+      "error",
+      {
+        "patterns": [
+          {
+            "group": [
+              "@radix-ui/*",
+              "radix-ui",
+              "@base-ui/*",
+              "@ui-sdk/*"
+            ],
+            "message": "Import the wrapper from components/ui instead."
+          },
+          {
+            "group": [
+              "framer-motion"
+            ],
+            "message": "Import from motion/react."
+          },
+          {
+            "group": [
+              "react-icons",
+              "react-icons/*",
+              "@heroicons/*",
+              "@tabler/icons-react",
+              "@phosphor-icons/*"
+            ],
+            "message": "Use the project's one icon set (lucide-react)."
+          }
+        ]
+      }
+    ],
+    "react/no-danger": "error",
+    "react/no-array-index-key": "error",
+    "react/jsx-no-useless-fragment": "error",
+    "jsx-a11y/anchor-has-content": "error",
+    "jsx-a11y/anchor-is-valid": "error",
+    "jsx-a11y/aria-props": "error",
+    "jsx-a11y/aria-proptypes": "error",
+    "jsx-a11y/aria-role": "error",
+    "jsx-a11y/autocomplete-valid": "error",
+    "jsx-a11y/click-events-have-key-events": "error",
+    "jsx-a11y/control-has-associated-label": "error",
+    "jsx-a11y/heading-has-content": "error",
+    "jsx-a11y/html-has-lang": "error",
+    "jsx-a11y/iframe-has-title": "error",
+    "jsx-a11y/interactive-supports-focus": "error",
+    "jsx-a11y/label-has-associated-control": "error",
+    "jsx-a11y/no-aria-hidden-on-focusable": "error",
+    "jsx-a11y/no-autofocus": "error",
+    "jsx-a11y/no-noninteractive-element-interactions": "error",
+    "jsx-a11y/no-redundant-roles": "error",
+    "jsx-a11y/no-static-element-interactions": "error",
+    "jsx-a11y/prefer-tag-over-role": "error",
+    "jsx-a11y/role-has-required-aria-props": "error",
+    "jsx-a11y/role-supports-aria-props": "error",
+    "jsx-a11y/tabindex-no-positive": "error"
+  },
+  "overrides": [
+    {
+      "files": [
+        "**/components/ui/**"
+      ],
+      "rules": {
+        "react/forbid-elements": "off",
+        "no-restricted-imports": "off"
+      }
+    }
+  ]
+}

@@ -24,6 +24,7 @@ DJs, selectors, dancers, engineers, and collectors can contribute without writin
 | Where should the next record enter? | [Timing](references/beatmatching.md) · [Phrasing](references/phrasing.md) · [Harmony](references/harmonic-mixing.md) · [Specialist models and benchmarks](references/music-models.md) |
 | Which move serves the music? | [Listening notes](references/listening-notes.md) · [31 transitions](references/transition-techniques.md) · [Mashup case studies and arrangements](references/creative-mashups.md) |
 | Will the mix translate to a club system? | [Engineering](references/audio-engineering.md) · [Review rubric](references/quality-control.md) |
+| How can I see and take over the mix? | [Six-channel DJM-V10 booth, replay and automation](references/booth.md) |
 
 ## Install
 
@@ -36,6 +37,8 @@ git clone https://github.com/torturado/dj-pro.git "$HOME/.agents/skills/dj-pro"
 Planning and reading the guides work immediately. For audio production, follow the [tool setup and 48-second example](references/tools.md). The scripts use Python 3.12, FFmpeg, ffprobe, and Rubber Band 3. Demucs is optional for stems. Provide local audio for rendering. A playlist link can help identify recordings and versions.
 
 ## Try it
+
+> Use $dj-pro to mix these two tracks and export the DJM-V10 booth. Give the vocal its own channel, mark the bass handoff and let me take over the controls in the browser.
 
 > Use $dj-pro to plan a Spanish remember set for a late slot. Here is my crate. Give me two possible routes into the last anthem and explain which you would take.
 
