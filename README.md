@@ -2,6 +2,8 @@
 
 An agent skill for planning, mixing, and reviewing DJ sets. It pairs a collection of DJ listening notes with local audio tools for cueing, stem separation, rendering, and quality checks.
 
+[![DJM-V10 replay showing the bass handoff from channel 3 to channel 4 as the crossfader moves right](assets/djm-v10.gif)](references/booth.md)
+
 **What would make you leave three beats of silence in a mix?** Count back from the returning kick. If the record sets up a stop and the next one lands exactly where the room expects it, let the silence do its job. If two edits accidentally leave a gap, try the incoming club intro a bar earlier. A meter will flag both.
 
 That distinction is the kind of musical judgment this project collects. [Read the listening notes](references/listening-notes.md) · [Contribute a reference](https://github.com/torturado/dj-pro/issues/new?template=listening-note.yml)
