@@ -2,7 +2,6 @@
 
 import argparse
 import base64
-import hashlib
 import json
 import os
 import subprocess
@@ -12,54 +11,24 @@ from pathlib import Path
 
 import numpy as np
 from audio import RATE, frames
+from panels import PHOTOS, digest_file, original_photo
 from render_session import prepare
 
 BOOTH = Path(__file__).resolve().parents[1] / "booth"
-PHOTOS = {
-    "mixer": (
-        "498/9328952f-6028-4d52-b675-2dbdf8ee8dac/djm-v10_1.png",
-        "d25e861ac11e72ac809011718b721c3238c9349d318acd2191361bd930d801ed",
-    ),
-    "deck": (
-        "1987/fd3058e7-9696-46c0-b0b2-1eb7306111c2/CDJ-3000_top.webp",
-        "04fb33771db1268f991f4ee33b756c9755bb9a1cd14d4f4a4db49504aadbf1f8",
-    ),
-}
 
 
 def encoded(path):
     return base64.b64encode(path.read_bytes()).decode("ascii")
 
 
-def digest_file(path):
-    with path.open("rb") as stream:
-        return hashlib.file_digest(stream, "sha256").hexdigest()
-
-
 def photo(device):
-    path, digest = PHOTOS[device]
+    _, digest = PHOTOS[device]
     cache = Path.home() / ".local/share/dj-pro/panels"
     cache.mkdir(parents=True, exist_ok=True)
     target = cache / f"{digest}.webp"
     if not target.is_file():
         with tempfile.TemporaryDirectory(dir=cache) as temp:
-            raw = Path(temp) / Path(path).name
-            subprocess.run(
-                [
-                    "curl",
-                    "-fsSL",
-                    "--retry",
-                    "2",
-                    "https://www.pioneerdj.com/product-images/" + path,
-                    "-o",
-                    raw,
-                ],
-                check=True,
-            )
-            if hashlib.sha256(raw.read_bytes()).hexdigest() != digest:
-                raise ValueError(
-                    f"Check the {device} panel image against the control map"
-                )
+            raw = original_photo(device)
             small = Path(temp) / "panel.webp"
             subprocess.run(
                 ["magick", raw, "-resize", "x2200", "-quality", "94", small], check=True
@@ -160,7 +129,7 @@ def package(folder, portable):
     (folder / "Cabina.html").write_text(template.replace("__SESSION__", contents, 1))
 
 
-def export(path, destination, portable):
+def export(path, destination, portable, video_4k=False):
     if destination.exists():
         raise FileExistsError("Choose a fresh output directory")
     plan = json.loads(path.read_text())
@@ -234,8 +203,14 @@ def export(path, destination, portable):
         session["masterSha256"] = digest_file(out / "session.mp3")
         manifest.write_text(json.dumps(session, allow_nan=False))
         package(out, portable)
+        if video_4k:
+            from export_video import export_video
+
+            export_video(out, out / "session-4k.mp4")
         out.rename(destination)
     print(destination / "Cabina.html")
+    if video_4k:
+        print(destination / "session-4k.mp4")
 
 
 if __name__ == "__main__":
@@ -247,7 +222,14 @@ if __name__ == "__main__":
         action="store_true",
         help="Embed master and all channels for a short performance",
     )
+    parser.add_argument(
+        "--video-4k",
+        action="store_true",
+        help="Include a fixed 3840 × 2160 booth replay in session-4k.mp4",
+    )
     args = parser.parse_args()
     if not (BOOTH / "dist/template.html").is_file():
         parser.error("Build the booth first. See references/booth.md")
-    export(args.plan.resolve(), args.destination.resolve(), args.portable)
+    export(
+        args.plan.resolve(), args.destination.resolve(), args.portable, args.video_4k
+    )

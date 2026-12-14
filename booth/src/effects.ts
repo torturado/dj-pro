@@ -306,3 +306,10 @@ export class BeatFX {
     return additive ? x + wet * depth : on ? x + (wet - input) * depth : x;
   }
 }
+
+export function effectTime(type: number, v: number) {
+  if (type === 12) {
+    return (v >= 100 ? "+" : "") + Math.round(v - 100) + " %";
+  }
+  return Math.round(v) + (type === 5 || type === 6 ? " %" : " ms");
+}

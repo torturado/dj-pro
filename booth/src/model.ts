@@ -340,3 +340,26 @@ export function activeBpm(s: Session, t: number, state: State) {
     120
   );
 }
+
+export function initialChannels(session: Session) {
+  const ordered = session.clips
+    .filter((c) => !c.port)
+    .sort((a, b) => Number(!!a.stem) - Number(!!b.stem) || a.at - b.at);
+  const used = [...new Set(ordered.map((c) => c.channel))];
+  return [used[0] ?? 3, used[1] ?? (used[0] === 4 ? 3 : 4)];
+}
+
+export function loaded(
+  p: { session: Session; now: number; state: State },
+  channel: number,
+) {
+  const clips = p.session.clips.filter((c) => c.channel === channel && !c.port);
+  return (
+    clips.find(
+      (c) =>
+        local(c, p.now) >= 0 && c.input === p.state["ch" + channel + ".input"],
+    ) ??
+    clips.find((c) => c.at > p.now) ??
+    clips.at(-1)
+  );
+}

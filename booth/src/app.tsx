@@ -11,7 +11,7 @@ import { Deck, drawWave, paintDeck } from "./deck";
 import { MixerPanel, describe, paintMixer } from "./mixer";
 import { clock, Player, unpack } from "./player";
 import type { Bundle } from "./player";
-import { channels, controls, local } from "./model";
+import { channels, controls, initialChannels, local } from "./model";
 import type { State } from "./model";
 import type { Monitor } from "./engine";
 
@@ -58,18 +58,11 @@ function Icon({ name }: { name: keyof typeof icons }) {
     </svg>
   );
 }
-function initialChannels() {
-  const ordered = p.session.clips
-    .filter((c) => !c.port)
-    .sort((a, b) => Number(!!a.stem) - Number(!!b.stem) || a.at - b.at);
-  const used = [...new Set(ordered.map((c) => c.channel))];
-  return [used[0] ?? 3, used[1] ?? (used[0] === 4 ? 3 : 4)];
-}
 function App() {
   const [, refresh] = useReducer((x) => x + 1, 0);
   const [view, setView] = useState(innerWidth < 680 ? 2 : 0);
   const [revision, setRevision] = useState(0);
-  const [decks, setDecks] = useState(initialChannels);
+  const [decks, setDecks] = useState(() => initialChannels(p.session));
   const [pick, setPick] = useState(-1);
   const [open, setOpen] = useState(false);
   const holder = useRef<HTMLDivElement>(null);
@@ -251,7 +244,7 @@ function App() {
                 .open(files)
                 .then(() => {
                   setRevision((x) => x + 1);
-                  setDecks(initialChannels());
+                  setDecks(initialChannels(p.session));
                   setPick(-1);
                 })
                 .catch((error: unknown) => {

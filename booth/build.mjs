@@ -8,9 +8,10 @@ const bundle = {
 };
 await build({
   ...bundle,
-  entryPoints: ["src/render.ts"],
+  entryPoints: ["src/render.ts", "src/video.ts"],
   platform: "node",
-  outfile: "dist/render.cjs",
+  outdir: "dist",
+  outExtension: { ".js": ".cjs" },
 });
 const model = await build({
   ...bundle,

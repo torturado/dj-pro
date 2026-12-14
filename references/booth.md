@@ -57,6 +57,30 @@ Open `take-01/Cabina.html` in desktop Chromium. Each export needs a fresh direct
 - **Long set.** Omit `--portable`. Keep the HTML beside `session.mp3` for direct replay. For manual mixing, use **Abrir** to select `performance.json`, `session.mp3` and every `input-*.s16` together. The importer checks the file digests. Budget 635 MB per hour of summed clip lengths for the stereo inputs, plus the master and scratch space. Manual mixing loads the inputs into memory. For low-memory devices export shorter sections.
 - **Reproduction.** Keep the original plan, edits and source files for future renders. The exported performance references prepared PCM. Use the same export's master for replay. To hear a change to the plan, render again.
 
+## 4K video
+
+The fixed wide shot shows both players and all six channel strips for the entire performance. It uses the original 3300-pixel panel photos, rotates the photographed knobs and moves the fader caps along their rails. The two players follow the same initial channel selection as the interactive booth. The video reads the performance clock, channel automation, effects, waveform data and meters from the export.
+
+Build the booth as above. Video rendering also needs a C++17 compiler, pkg-config, development files for Cairo, libswscale, x264 and json-c, and FFmpeg with the `setts` bitstream filter. Use a destination with space for both the encoded parts and the MP4. The example commands below use the `P` and `S` variables from the setup section.
+
+For a new cue plan, include the MP4 in the same export.
+
+```bash
+"$P" -B "$S/export_booth.py" booth.json take-4k --video-4k
+```
+
+For a previous export, point the renderer at the folder containing `performance.json`, `session.mp3` and every `input-*.s16`. Choose a fresh MP4 path, including a different drive if needed.
+
+```bash
+"$P" -B "$S/export_video.py" take-01 set-4k.mp4
+```
+
+The first command creates `take-4k/session-4k.mp4`. Both paths encode 3840 × 2160 at 25 fps with H.264, BT.709 and stereo AAC at 48 kHz from the mastered MP3. Chapters come from that MP3. Check a transition at 100% scale, follow the two meters and faders through the handoff, and decode the whole file.
+
+```bash
+ffmpeg -v error -xerror -i take-4k/session-4k.mp4 -map 0:v:0 -map 0:a:0 -f null -
+```
+
 ## Control lanes
 
 Inspect `booth/dist/controls.json` for every accepted ID, range, label, initial value and ordered list of choices. The build generates the catalog from the mixer registry. Choices use zero-based integer indices. A lane is a number or a nonempty array of strictly increasing `[second, value, shape?]` points. A shape applies to the segment **leaving** that point. The default is linear in the displayed unit. Use `smooth` for an eased sweep, `step` for a hold or `gain` to interpolate a dB control in linear amplitude. Switches always step. Endpoints hold. A value of −90 dB denotes a kill on controls that support it.

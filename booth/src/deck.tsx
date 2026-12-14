@@ -1,6 +1,6 @@
 import { memo, useRef, useState } from "react";
 
-import { clamp, local, meterRate, rate } from "./model";
+import { clamp, loaded, local, meterRate, rate } from "./model";
 import type { Clip } from "./model";
 import { clock } from "./player";
 import type { Player } from "./player";
@@ -8,17 +8,6 @@ import type { DeckAction } from "./engine";
 import { Button } from "./components/ui";
 import { box, skin } from "./mixer";
 
-export function loaded(p: Player, channel: number) {
-  const clips = p.session.clips.filter((c) => c.channel === channel && !c.port);
-  return (
-    clips.find(
-      (c) =>
-        local(c, p.now) >= 0 && c.input === p.state["ch" + channel + ".input"],
-    ) ??
-    clips.find((c) => c.at > p.now) ??
-    clips.at(-1)
-  );
-}
 function position(p: Player, clip: Clip) {
   const source = p.sources[clip.channel - 1];
   if (p.manual && source?.index === p.session.clips.indexOf(clip)) {

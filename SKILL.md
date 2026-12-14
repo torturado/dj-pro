@@ -1,6 +1,6 @@
 ---
 name: dj-pro
-description: Plan, produce, master, and critique DJ mixes, from a two-track transition to a full set. Use for DJ sets from playlists or audio files, track selection, cue sheets, beatmatching, phrasing, harmonic mixing, creative transitions, mashups, stem edits, timestamped mix reviews, researching DJ techniques, and studying published sets. Covers Spanish remember, eurodance, mákina, trance, techno, house, and open format. Respond in the user's language.
+description: Plan, produce, master, and critique DJ mixes, from a two-track transition to a full set. Use for DJ sets from playlists or audio files, 4K YouTube videos with synchronized decks and mixer, track selection, cue sheets, beatmatching, phrasing, harmonic mixing, creative transitions, mashups, stem edits, timestamped mix reviews, researching DJ techniques, and studying published sets. Covers Spanish remember, eurodance, mákina, trance, techno, house, and open format. Respond in the user's language.
 ---
 
 # DJ Pro
@@ -27,6 +27,8 @@ Decide what the listener gains from hearing these records together. Give each pa
 ## Produce and verify
 
 - For a visual replay, interactive booth or DJM-V10 performance, use the [booth workflow](references/booth.md) from the first edit. Write the channel moves into the cue plan as you mix. Export the audio and player together with `export_booth.py`. Check the recorded controls, meter levels and sound before, during and after a handoff, including a backward seek. Label a reconstruction from a finished mix as an interpretation.
+
+- For booth videos and YouTube sets, default to the [fixed 4K export](references/booth.md#4k-video). Keep both CDJ-3000s and the original six-channel DJM-V10 fully visible throughout. Use `--video-4k` for new mixes or `export_video.py` for existing booth folders. Inspect a decoded frame at native size for legible labels and check the audio and chapter times before delivery.
 
 - When an estimate or a published statistic drives an edit, check the [mix research and diagnostic examples](references/mix-research.md) for assumptions, counterexamples and ways to verify it.
 - Render the most exposed transitions first, including a phrase on both sides. Check each deck and the sum. Fix overlapping lyrics, drift, bass holes, and artifacts at their source. Assemble the full set and apply [audio engineering](references/audio-engineering.md).

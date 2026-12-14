@@ -27,6 +27,7 @@ DJs, selectors, dancers, engineers, and collectors can contribute without writin
 | Which move serves the music? | [Listening notes](references/listening-notes.md) · [31 transitions](references/transition-techniques.md) · [Mashup case studies and arrangements](references/creative-mashups.md) |
 | Will the mix translate to a club system? | [Engineering](references/audio-engineering.md) · [Review rubric](references/quality-control.md) |
 | How can I see and take over the mix? | [Six-channel DJM-V10 booth, replay and automation](references/booth.md) |
+| How do I export a YouTube set? | [Fixed 4K booth video with synchronized controls and chapters](references/booth.md#4k-video) |
 
 ## Install
 

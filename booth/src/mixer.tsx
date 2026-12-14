@@ -11,7 +11,7 @@ import {
   gain,
 } from "./model";
 import type { State } from "./model";
-import { parameter, parameterLimit } from "./effects";
+import { effectTime, parameter, parameterLimit } from "./effects";
 import type { Player } from "./player";
 
 export function skin(photo: string): CSSProperties & { "--photo": string } {
@@ -126,12 +126,6 @@ add("effect", 880, 783, 34, "selector", 13);
 add("time", 880, 848, 34);
 add("depth", 880, 921, 38);
 button("fx", 880, 991, 39);
-function effectTime(type: number, v: number) {
-  if (type === 12) {
-    return (v >= 100 ? "+" : "") + Math.round(v - 100) + " %";
-  }
-  return Math.round(v) + (type === 5 || type === 6 ? " %" : " ms");
-}
 export function describe(id: string, value: number, effect = 0) {
   const spec = controls[id];
   if (spec.options) {
